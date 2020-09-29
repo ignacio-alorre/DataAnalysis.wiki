@@ -8,7 +8,7 @@ To make sense out of the data once it's been formatted for reporting we use thes
 * **Prescriptive**: It's purpose is to literally prescribe what **ACTION** to take to eliminate a future problem or take full advantage of a promising trend
 
 
-**Business Intelligence**: Focuses on descriptive, diagnostic and predictive analytics - Finding and using insights
+**Business Intelligence**: Focuses on descriptive, diagnostic and predictive analytics - Finding and using insights<br>
 **Data Science [Machine Learning]**: Provides predictions and prescriptions - Automation is anther key focus
 
 While descriptive and diagnostic analytics offer a **reactive** approach, predictive and prescriptive analytics makes users **proactive**
@@ -22,7 +22,7 @@ While descriptive and diagnostic analytics offer a **reactive** approach, predic
 If we want data to work for us, we must be able to ask the right questions. We need to understand and identify the business requirements and pick a strategy to get to the end state
 
 **2- Collect the right data**<br>
-*Which data do I need to solve the business problem that has been identified?*
+*Which data do I need to solve the business problem that has been identified?*<br>
 Look at the data, all the facts and figures. This data on its own provides no real context or information regarding patterns. So to use it for analytics we need to identify the right data that is relevant in solving the problem
 
 **3- Acquire Information**<br>
